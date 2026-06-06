@@ -1,0 +1,10 @@
+# tag|source under home/|target under $HOME|description
+core|.editorconfig|.editorconfig|EditorConfig defaults
+git|.config/git/ignore|.config/git/ignore|Git global ignore file
+cli|.tmux.conf|.tmux.conf|tmux configuration
+shell-fish|.config/fish/config.fish|.config/fish/config.fish|fish configuration
+shell-fish|.config/fish/conf.d/aliases.fish|.config/fish/conf.d/aliases.fish|fish aliases
+shell-fish|.config/fish/conf.d/env.fish|.config/fish/conf.d/env.fish|fish environment
+editor-nvim|.config/nvim/init.lua|.config/nvim/init.lua|Neovim configuration
+terminal-alacritty|.config/alacritty/alacritty.toml|.config/alacritty/alacritty.toml|Alacritty configuration
+prompt-starship|.config/starship.toml|.config/starship.toml|Starship prompt configuration

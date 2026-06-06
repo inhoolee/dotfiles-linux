@@ -1,0 +1,8 @@
+xdg-utils
+xdg-user-dirs
+wl-clipboard
+xclip
+pipewire
+wireplumber
+pavucontrol
+network-manager-applet

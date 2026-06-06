@@ -1,0 +1,11 @@
+git
+curl
+wget
+ca-certificates
+openssh
+rsync
+unzip
+tar
+gzip
+xz
+sudo

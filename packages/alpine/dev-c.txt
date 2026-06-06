@@ -1,0 +1,10 @@
+build-base
+clang
+cmake
+ninja
+gdb
+lldb
+valgrind
+ccache
+pkgconf
+bear

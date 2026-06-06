@@ -1,0 +1,10 @@
+build-essential
+clang
+cmake
+ninja-build
+gdb
+lldb
+valgrind
+ccache
+pkg-config
+bear

@@ -1,0 +1,1 @@
+# WezTerm is not consistently available in Alpine stable repositories.

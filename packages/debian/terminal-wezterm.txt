@@ -1,0 +1,1 @@
+# WezTerm is usually installed from upstream packages on Debian/Ubuntu.

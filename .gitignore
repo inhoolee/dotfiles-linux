@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+*.pem
+id_rsa
+id_ed25519
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local test artifacts
+.git-local/
+.cache/
+tmp/
+dist/

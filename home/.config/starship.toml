@@ -1,0 +1,25 @@
+add_newline = false
+command_timeout = 1000
+
+[character]
+success_symbol = "[>](bold green)"
+error_symbol = "[>](bold red)"
+
+[directory]
+truncation_length = 4
+truncate_to_repo = false
+
+[git_branch]
+symbol = "git:"
+style = "bold blue"
+
+[git_status]
+format = "([$all_status$ahead_behind]($style) )"
+
+[python]
+symbol = "py "
+format = "[$symbol$version( $virtualenv)]($style) "
+
+[c]
+symbol = "c "
+format = "[$symbol$version]($style) "

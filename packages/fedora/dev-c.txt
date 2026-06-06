@@ -1,0 +1,12 @@
+gcc
+gcc-c++
+make
+clang
+cmake
+ninja-build
+gdb
+lldb
+valgrind
+ccache
+pkgconf-pkg-config
+bear

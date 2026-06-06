@@ -1,0 +1,8 @@
+xdg-utils
+xdg-user-dirs
+wl-clipboard
+xclip
+pipewire-audio
+wireplumber
+pavucontrol
+network-manager-gnome

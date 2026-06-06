@@ -1,0 +1,7 @@
+python
+python-pip
+python-pipx
+python-virtualenv
+uv
+ruff
+python-pytest

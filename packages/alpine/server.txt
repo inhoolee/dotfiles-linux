@@ -1,0 +1,4 @@
+openssh
+ufw
+fail2ban
+rsync

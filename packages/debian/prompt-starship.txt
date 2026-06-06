@@ -1,0 +1,1 @@
+# Starship is not consistently available in Debian/Ubuntu official repositories.

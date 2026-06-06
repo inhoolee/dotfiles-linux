@@ -1,0 +1,5 @@
+tlp
+powertop
+acpi
+upower
+brightnessctl

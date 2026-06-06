@@ -1,0 +1,6 @@
+python3
+py3-pip
+py3-virtualenv
+pipx
+ruff
+py3-pytest
